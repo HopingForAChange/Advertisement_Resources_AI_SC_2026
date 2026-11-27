@@ -1,0 +1,1 @@
+This is an advertisement script for the fictional cooking oil company Goldspurts. The script has been made with the help of both ChatGPT and Gemini. ElevenLabs has been used to turn the draft into audio.
